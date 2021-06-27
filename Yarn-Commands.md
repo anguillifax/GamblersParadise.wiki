@@ -14,10 +14,7 @@ Parameters are case insensitive except for specialty one-off commands.
 Sets the current text background and character portrait. Valid ids include `none, izzy, scarlet, sky, house`. Valid portraits include at least `default` and depend on what art assets are available. Usage examples: `<<s none>>`, `<<s izzy>>`, `<<s scarlet leer>>`.
 
 `PaintBackground(backgroundName)`
-Sets the background to the given image.
-
-`PaintLayout(id)`
-Sets the layout of elements in the UI. Valid layouts include `normal, roll`.
+Sets the layout of elements in the UI. Special layouts include `focus`.
 
 # Sound
 
