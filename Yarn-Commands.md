@@ -16,7 +16,7 @@ Parameters are case insensitive except for specialty one-off commands.
 Sets the current text background and character portrait. Valid ids include `none, izzy, scarlet, sky, house`. Valid portraits include at least `default` and depend on what art assets are available. Usage examples: `<<s none>>`, `<<s izzy>>`, `<<s scarlet leer>>`.
 
 `PaintBackground(backgroundName)`
-Sets the layout of elements in the UI. Special layouts include `focus`.
+Sets the layout of elements in the UI. Special layouts include `focus`, `vessel bgImg`.
 
 # Sound
 
@@ -36,16 +36,14 @@ Unloads the current scene and loads in a new scene. This is for cuts to death / 
 # Miscellaneous
 
 `Spawn(prefab)`
-Instantiate the prefab into the scene temporarily. Object is destroyed after line complete.
+Instantiate the prefab into the scene temporarily. Object is destroyed after line complete. (Not implemented).
 
 `ChangeTokens(delta)`
 Adds *delta* tokens to the player's possession. If negative, tokens are removed. Example `<<ChangeTokens -1>>`.
 
-# Plumbing
-
 `Vessel()` Controls vessel state.
 
-# Random Encounters (not implemented)
+# Random Encounters (Not Implemented)
 
 `LoadRandomEncounter()`
 Unloads the current scene and loads a random scene from the pool.
