@@ -21,10 +21,7 @@ Sets the layout of elements in the UI. Valid layouts include `normal, roll`.
 Plays a sound with the given name.
 
 `PlayMusic(musicName)`
-Starts playing the given track on repeat in the background. If a track is playing, it crossfades.
-
-`StopMusic()`
-Stops the currently playing track, if any.
+Starts playing the given track on repeat in the background. If a track is playing, it crossfades. Valid tracks include `encounter, creepy, gameover`. The special value `none` will stop any playing track.
 
 # Transitions
 
