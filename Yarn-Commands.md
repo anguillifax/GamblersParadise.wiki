@@ -31,8 +31,7 @@ Stops the currently playing track, if any.
 `LoadScene(sceneName)`
 Unloads the current scene and loads in a new scene. This is for cuts to death / credit scenes. Valid scene names include `GameOver, Credits` (case matters).
 
-`Jump(nodeName)`
-Starts playing the node with the given name after the current line is complete.
+`[[NodeName]]` Jumps to node with given name (from Yarn built-ins).
 
 # Miscellaneous
 
