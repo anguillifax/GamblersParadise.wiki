@@ -6,8 +6,8 @@ Parameters are case insensitive except for specialty one-off commands.
 
 # Art
 
-`PaintSpeaker(speakerId, portrait)` `sp(speakerId, portrait)` `S`
-Sets the current text background and character portrait. Valid ids include `none, izzy, scarlet, sky, house`. Valid portraits include at least `default` and depend on what art assets are available. Usage examples: `<<S none>>`, `<<S izzy>>`, `<<S scarlet leer>>`.
+`PaintSpeaker(speakerId, portrait)` with aliases `sp(...)` `s(...)`
+Sets the current text background and character portrait. Valid ids include `none, izzy, scarlet, sky, house`. Valid portraits include at least `default` and depend on what art assets are available. Usage examples: `<<s none>>`, `<<s izzy>>`, `<<s scarlet leer>>`.
 
 `PaintBackground(backgroundName)`
 Sets the background to the given image.
