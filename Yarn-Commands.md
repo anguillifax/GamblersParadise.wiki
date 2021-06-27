@@ -4,6 +4,10 @@ All changes persist until otherwise cleared. Exceptions that are cleared sooner 
 
 Parameters are case insensitive except for specialty one-off commands.
 
+# Variables
+
+`tokens` Number of soul tokens. Remember to use Yarn's pluralization tools.
+
 # Art
 
 `PaintSpeaker(speakerId, portrait)` with aliases `sp(...)` `s(...)`
