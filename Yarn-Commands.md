@@ -8,6 +8,8 @@ Parameters are case insensitive except for specialty one-off commands.
 
 `tokens` Number of soul tokens. Remember to use Yarn's pluralization tools.
 
+`wasScarlet` True if the outcome of the last roll was Scarlet.
+
 # Art
 
 `PaintSpeaker(speakerId, portrait)` with aliases `sp(...)` `s(...)`
@@ -38,6 +40,10 @@ Instantiate the prefab into the scene temporarily. Object is destroyed after lin
 
 `ChangeTokens(delta)`
 Adds *delta* tokens to the player's possession. If negative, tokens are removed. Example `<<ChangeTokens -1>>`.
+
+# Plumbing
+
+`Vessel()` Controls vessel state.
 
 # Random Encounters (not implemented)
 
