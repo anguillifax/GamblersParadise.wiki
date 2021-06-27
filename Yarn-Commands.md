@@ -2,6 +2,8 @@
 
 All changes persist until otherwise cleared. Exceptions that are cleared sooner are noted.
 
+Parameters are case insensitive except for specialty one-off commands.
+
 # Art
 
 **`PaintSpeaker(speakerId, portrait)` `sp(speakerId, portrait)`**
