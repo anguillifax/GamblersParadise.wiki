@@ -1,13 +1,17 @@
+# General
+
+All changes persist until otherwise cleared. Exceptions that are cleared sooner are noted.
+
 # Art
 
-`PaintSpeaker(speakerId, portrait)` `sp(speakerId, portrait)`
-Sets the current text background and character portrait.
+**`PaintSpeaker(speakerId, portrait)` `sp(speakerId, portrait)`**
+Sets the current text background and character portrait. Valid ids include `none, izzy, scarlet, sky, house`. Valid portraits include at least `default` and depend on what art assets are available. Usage examples: `<<sp none>>`, `<<sp izzy>>`, `<<sp scarlet leer>>`.
 
 `PaintBackground(backgroundName)`
 Sets the background to the given image.
 
 `PaintLayout(id)`
-Sets the layout of elements in the UI.
+Sets the layout of elements in the UI. Valid layouts include `normal, roll`.
 
 # Sound
 
@@ -15,7 +19,7 @@ Sets the layout of elements in the UI.
 Plays a sound with the given name.
 
 `PlayMusic(musicName)`
-Starts playing the given track on repeat in the background.
+Starts playing the given track on repeat in the background. If a track is playing, it crossfades.
 
 `StopMusic()`
 Stops the currently playing track, if any.
@@ -23,20 +27,20 @@ Stops the currently playing track, if any.
 # Transitions
 
 `LoadScene(sceneName)`
-Unloads the current scene and loads in a new scene. This is for cuts to death / credit scenes.
+Unloads the current scene and loads in a new scene. This is for cuts to death / credit scenes. Valid scene names include `GameOver, Credits` (case matters).
 
 `Jump(nodeName)`
-Starts playing the node with the given name.
+Starts playing the node with the given name after the current line is complete.
 
 # Miscellaneous
 
 `Spawn(prefab)`
-Instantiate the prefab into the scene temporarily. Destroyed after line complete.
+Instantiate the prefab into the scene temporarily. Object is destroyed after line complete.
 
 `ChangeTokens(delta)`
-Adds *delta* tokens to the player's possession. If negative, tokens are removed.
+Adds *delta* tokens to the player's possession. If negative, tokens are removed. Example `<<ChangeTokens -1>>`.
 
-# Random Encounters 
+# Random Encounters (not implemented)
 
 `LoadRandomEncounter()`
 Unloads the current scene and loads a random scene from the pool.
